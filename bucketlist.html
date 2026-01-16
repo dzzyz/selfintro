@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>2025 Bucket List</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+
+      body {
+        font-family: "Segoe Print", "Comic Sans MS", "Bradley Hand", cursive;
+        background: #fff6cc;
+        color: #3a2b1b;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 32px 16px;
+      }
+
+      .paper {
+        width: min(92vw, 720px);
+        background: repeating-linear-gradient(
+          to bottom,
+          #fff8db 0px,
+          #fff8db 26px,
+          #f3e7b6 27px,
+          #fff8db 28px
+        );
+        border-radius: 20px;
+        padding: 36px 32px 40px;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+        border: 1px solid rgba(141, 106, 59, 0.2);
+      }
+
+      h1 {
+        margin: 0 0 20px;
+        font-size: clamp(2rem, 4vw, 2.6rem);
+        text-align: center;
+      }
+
+      .list {
+        display: grid;
+        gap: 14px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .item {
+        display: grid;
+        grid-template-columns: 24px 1fr;
+        gap: 12px;
+        align-items: center;
+        font-size: 1.1rem;
+      }
+
+      .item input {
+        width: 20px;
+        height: 20px;
+        accent-color: #c59b42;
+      }
+
+      .item label {
+        cursor: pointer;
+      }
+
+      .item input:checked + label {
+        text-decoration: line-through;
+        opacity: 0.6;
+      }
+
+      .back {
+        margin-top: 28px;
+        text-align: center;
+      }
+
+      .back a {
+        color: #7a5a22;
+        text-decoration: none;
+        border-bottom: 2px solid rgba(122, 90, 34, 0.35);
+        padding-bottom: 2px;
+      }
+
+      .back a:hover {
+        color: #5f471a;
+        border-bottom-color: rgba(95, 71, 26, 0.6);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="paper">
+      <h1>2025 Bucket List</h1>
+      <ul class="list">
+        <li class="item">
+          <input id="item-1" type="checkbox" />
+          <label for="item-1">새벽 러닝 10회 도전하기</label>
+        </li>
+        <li class="item">
+          <input id="item-2" type="checkbox" />
+          <label for="item-2">주말에 근교 여행 3번 가기</label>
+        </li>
+        <li class="item">
+          <input id="item-3" type="checkbox" />
+          <label for="item-3">새로운 취미 클래스 수강하기</label>
+        </li>
+        <li class="item">
+          <input id="item-4" type="checkbox" />
+          <label for="item-4">맛집 리스트 20곳 정복하기</label>
+        </li>
+        <li class="item">
+          <input id="item-5" type="checkbox" />
+          <label for="item-5">사진으로 한 달 기록 남기기</label>
+        </li>
+        <li class="item">
+          <input id="item-6" type="checkbox" />
+          <label for="item-6">새 요리 10개 만들어 보기</label>
+        </li>
+        <li class="item">
+          <input id="item-7" type="checkbox" />
+          <label for="item-7">책 12권 읽고 기록하기</label>
+        </li>
+        <li class="item">
+          <input id="item-8" type="checkbox" />
+          <label for="item-8">디지털 디톡스 하루 해보기</label>
+        </li>
+        <li class="item">
+          <input id="item-9" type="checkbox" />
+          <label for="item-9">감사 일기 30일 챌린지</label>
+        </li>
+        <li class="item">
+          <input id="item-10" type="checkbox" />
+          <label for="item-10">가족과 특별한 하루 보내기</label>
+        </li>
+      </ul>
+      <div class="back"><a href="index.html">프로필로 돌아가기</a></div>
+    </main>
+  </body>
+</html>
